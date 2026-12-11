@@ -1,0 +1,19 @@
+{
+  "scopeName": "source.rplus",
+  "patterns": [
+    {"name": "comment.line.double-slash.rplus", "match": "//.*$"},
+    {"name": "string.quoted.double.rplus", "begin": "\"", "end": "\"|$",
+     "patterns": [{"name": "constant.character.escape.rplus", "match": "\\\\."}]},
+    {"match": "(?i)(?<![\\p{L}\\p{N}_])(создай)\\s+(функцию)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)",
+     "captures": {"1": {"name": "keyword.other.rplus"}, "2": {"name": "keyword.other.rplus"}, "3": {"name": "entity.name.function.rplus"}}},
+    {"match": "(?i)(?<![\\p{L}\\p{N}_])(вызови)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)",
+     "captures": {"1": {"name": "keyword.other.rplus"}, "2": {"name": "entity.name.function.rplus"}}},
+    {"name": "keyword.control.rplus", "match": "(?i)(?<![\\p{L}\\p{N}_])(если|иначе|пока|повтори|раз|верни)(?![\\p{L}\\p{N}_])"},
+    {"name": "keyword.other.rplus", "match": "(?i)(?<![\\p{L}\\p{N}_])(создай|измени|покажи|спроси|прочитай|запиши|добавь|проверь|подключи|вызови|функцию|дай|ему|значение|на|с|текстом|сохрани|ответ|в|файл|переменную|существует|ли)(?![\\p{L}\\p{N}_])"},
+    {"name": "keyword.operator.logical.rplus", "match": "(?i)(?<![\\p{L}\\p{N}_])(и|или|не|равно|больше|меньше)(?![\\p{L}\\p{N}_])"},
+    {"name": "support.function.builtin.rplus", "match": "(?<![\\p{L}\\p{N}_])(длина|тип|строка|число|целое|диапазон)(?![\\p{L}\\p{N}_])"},
+    {"name": "constant.language.rplus", "match": "(?i)(?<![\\p{L}\\p{N}_])(истина|ложь)(?![\\p{L}\\p{N}_])"},
+    {"name": "constant.numeric.rplus", "match": "(?<![\\p{L}_])\\d+(\\.\\d+)?"},
+    {"name": "keyword.operator.arithmetic.rplus", "match": "[+\\-*/%]"}
+  ]
+}

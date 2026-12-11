@@ -1,0 +1,12 @@
+{
+  "name": "rplus-lang", "displayName": "r+ Language", "version": "0.0.1",
+  "description": "r+ (.rp) language support with file icon", "publisher": "rplus",
+  "engines": { "vscode": "^1.70.0" }, "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [ { "id": "rplus", "aliases": ["r+", "rplus"],
+      "extensions": [".rp"], "configuration": "./language-configuration.json",
+      "icon": { "light": "./icons/rplus.svg", "dark": "./icons/rplus.svg" } } ],
+    "grammars": [ { "language": "rplus", "scopeName": "source.rplus",
+      "path": "./syntaxes/rplus.tmLanguage.json" } ]
+  }
+}
